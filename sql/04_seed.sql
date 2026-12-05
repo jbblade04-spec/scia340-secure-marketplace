@@ -15,25 +15,25 @@ INSERT INTO market.categories (category_id, name) OVERRIDING SYSTEM VALUE VALUES
 
 INSERT INTO market.users (user_id, email, password_hash, account_type, is_seller) OVERRIDING SYSTEM VALUE VALUES
 
-(1, 'alice@example.test', 'FAKE-HASH-NOT-A-REAL-PASSWORD-01', 'member',  false),
-  (2, 'bob@example.test',   'FAKE-HASH-NOT-A-REAL-PASSWORD-02', 'member',  true),
-  (3, 'carol@example.test', 'FAKE-HASH-NOT-A-REAL-PASSWORD-03', 'member',  true),
-  (4, 'dave@example.test',  'FAKE-HASH-NOT-A-REAL-PASSWORD-04', 'member',  false),
+(1, 'theo@example.test', 'FAKE-HASH-NOT-A-REAL-PASSWORD-01', 'member',  false),
+  (2, 'rowan@example.test',   'FAKE-HASH-NOT-A-REAL-PASSWORD-02', 'member',  true),
+  (3, 'kai@example.test', 'FAKE-HASH-NOT-A-REAL-PASSWORD-03', 'member',  true),
+  (4, 'felix@example.test',  'FAKE-HASH-NOT-A-REAL-PASSWORD-04', 'member',  false),
   (5, 'sam@example.test',   'FAKE-HASH-NOT-A-REAL-PASSWORD-05', 'support', false),
-  (6, 'anastasia@example.test',   'FAKE-HASH-NOT-A-REAL-PASSWORD-06', 'support', false),
-  (7, 'defne@example.test',   'FAKE-HASH-NOT-A-REAL-PASSWORD-07', 'admin',   false),
-  (8, 'tyrone@example.test',  'FAKE-HASH-NOT-A-REAL-PASSWORD-08', 'auditor', false);
+  (6, 'wesly@example.test',   'FAKE-HASH-NOT-A-REAL-PASSWORD-06', 'support', false),
+  (7, 'amelia@example.test',   'FAKE-HASH-NOT-A-REAL-PASSWORD-07', 'admin',   false),
+  (8, 'micah@example.test',  'FAKE-HASH-NOT-A-REAL-PASSWORD-08', 'auditor', false);
 
 INSERT INTO market.profiles (user_id, display_name, bio)
 VALUES
-(1, 'AliceA',       'Collects retro games'),
-  (2, 'BobsRetro',    'Refurbished consoles'),
-  (3, 'CarolBOutside', 'Outdoor gear and books'),
-  (4, 'DaveD',        NULL),
+(1, 'TheoA',       'Collects retro games'),
+  (2, 'RowanRetro',    'Refurbished consoles'),
+  (3, 'KaiOutside', 'Outdoor gear and books'),
+  (4, 'FelixD',        NULL),
   (5, 'Support-Sam',  NULL),
-  (6, 'Support-Anastasia',  NULL),
-  (7, 'Admin-Defne',    NULL),
-  (8, 'Auditor-Tyrone', NULL);
+  (6, 'Support-Wesly',  NULL),
+  (7, 'Admin-Amelia',    NULL),
+  (8, 'Auditor-Micah', NULL);
 
 -- LISTINGS :)
 
