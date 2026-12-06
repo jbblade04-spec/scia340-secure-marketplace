@@ -139,13 +139,13 @@ BEGIN
    END IF;
 END $$;
 GRANT marketplace_Owner TO marketplace_BreakGlass;
-REVOKE ALL ON DATABASE marketplace FROM PUBLIC;
-GRANT CONNECT ON DATABASE marketplace TO marketplace_Applogin; 
-GRANT CONNECT ON DATABASE marketplace TO marketplace_SupportLogin;
-GRANT CONNECT ON DATABASE marketplace TO marketplace_AuditLogin;
-GRANT CONNECT ON DATABASE marketplace TO marketplace_AdminLogin;
-GRANT CONNECT ON DATABASE marketplace TO marketplace_BackupLogin;
-GRANT CONNECT ON DATABASE marketplace TO marketplace_Migrator;
+REVOKE ALL ON DATABASE neondb FROM PUBLIC;
+GRANT CONNECT ON DATABASE neondb TO marketplace_Applogin; 
+GRANT CONNECT ON DATABASE neondb TO marketplace_SupportLogin;
+GRANT CONNECT ON DATABASE neondb TO marketplace_AuditLogin;
+GRANT CONNECT ON DATABASE neondb TO marketplace_AdminLogin;
+GRANT CONNECT ON DATABASE neondb TO marketplace_BackupLogin;
+GRANT CONNECT ON DATABASE neondb TO marketplace_Migrator;
 GRANT USAGE ON SCHEMA market TO Buyers, Sellers, SupportStaff,
       marketplace_Admin, marketplace_Auditor, marketplace_Backup;
 GRANT USAGE ON SCHEMA audit TO marketplace_Auditor, marketplace_Backup, marketplace_Admin;
